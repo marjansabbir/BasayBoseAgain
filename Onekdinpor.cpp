@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std ;
 
-int main (){
+int main (){ // Khulnar mal da shi kintu <3
 
 
     int n ;
